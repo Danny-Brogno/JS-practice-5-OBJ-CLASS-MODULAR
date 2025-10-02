@@ -1,0 +1,40 @@
+/* DEFAULT CLASSES */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  list-style: none;
+  color: inherit;
+}
+
+li {
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  font-family: "Host Grotesk", sans-serif;
+  font-style: normal;
+  background-color: #1B1212;
+  color: navy;
+  position: relative;
+}
+
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+
+/* ALL CSS HERE */
+
+header h1 {
+  display: flex;
+  justify-content: center;
+  font-size: 4em;
+}
